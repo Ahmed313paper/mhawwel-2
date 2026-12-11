@@ -11,7 +11,7 @@ import {
   X,
 } from 'lucide-react';
 import { Translations } from '../i18n/translations';
-import { DetectedOS, MUHAWWIL_APK_URL } from '../hooks/useInstallDetector';
+import { DetectedOS, MUHAWWIL_APK_URL, MUHAWWIL_APP_VERSION } from '../hooks/useInstallDetector';
 import { MuhawwilIcon } from './BrandGraphics';
 
 interface InstallCenterModalProps {
@@ -71,7 +71,7 @@ export const InstallCenterModal: React.FC<InstallCenterModalProps> = ({
     if (MUHAWWIL_APK_URL) {
       const a = document.createElement('a');
       a.href = MUHAWWIL_APK_URL;
-      a.download = 'Muhawwil-v1.0.0.apk';
+      a.download = 'Muhawwil-V2.0.apk';
       a.click();
     } else {
       onNotify(t.installCenter.apkComingSoon, 'info');
@@ -79,12 +79,8 @@ export const InstallCenterModal: React.FC<InstallCenterModalProps> = ({
   };
 
   const handleCheckUpdates = async () => {
-    const res = await onForceUpdate();
-    if (res === 'updated') {
-      window.location.reload();
-    } else {
-      onNotify(t.settings.upToDateToast, 'success');
-    }
+    await onForceUpdate();
+    window.location.href = window.location.pathname + '?v=' + Date.now();
   };
 
   return (
@@ -114,7 +110,7 @@ export const InstallCenterModal: React.FC<InstallCenterModalProps> = ({
                 {t.installCenter.modalTitle}
               </h2>
               <p className="text-xs truncate" style={{ color: 'var(--text-muted)' }}>
-                {t.installCenter.deviceDetectedPrefix} {osLabel}
+                {t.installCenter.deviceDetectedPrefix} {osLabel} · {MUHAWWIL_APP_VERSION}
               </p>
             </div>
           </div>
@@ -239,7 +235,7 @@ export const InstallCenterModal: React.FC<InstallCenterModalProps> = ({
           </button>
         </div>
 
-        {/* What's New v1.0.0 */}
+        {/* What's New V2.0 */}
         <div
           className="rounded-xl p-4 border mb-3"
           style={{

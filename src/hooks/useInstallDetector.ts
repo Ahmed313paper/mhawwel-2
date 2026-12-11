@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 
+export const MUHAWWIL_APP_VERSION = 'V2.0';
 export const MUHAWWIL_APK_URL = 'https://github.com/Ahmed313paper/project/releases/download/v2.0/muhwwil.apk';
 
 export type DetectedOS =
@@ -99,29 +100,25 @@ export function useInstallDetector() {
   }, [deferredPrompt]);
 
   /**
-   * Clears Cache Storage and forces Service Worker update while preserving IndexedDB & localStorage.
+   * Unregisters all active Service Workers for the origin and clears all Cache Storage entries
+   * while preserving IndexedDB & localStorage user preferences.
    */
   const forceCheckAndUpdate = useCallback(async (): Promise<'updated' | 'latest'> => {
     setIsCheckingUpdate(true);
     try {
-      let hadUpdate = false;
+      if ('serviceWorker' in navigator) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        if (regs.length > 0) {
+          await Promise.all(regs.map((reg) => reg.unregister().catch(() => false)));
+        }
+      }
       if ('caches' in window) {
         const keys = await caches.keys();
         if (keys.length > 0) {
           await Promise.all(keys.map((key) => caches.delete(key)));
         }
       }
-      if ('serviceWorker' in navigator) {
-        const reg = await navigator.serviceWorker.getRegistration();
-        if (reg) {
-          await reg.update();
-          if (reg.waiting) {
-            reg.waiting.postMessage({ type: 'SKIP_WAITING' });
-            hadUpdate = true;
-          }
-        }
-      }
-      return hadUpdate ? 'updated' : 'latest';
+      return 'updated';
     } finally {
       setIsCheckingUpdate(false);
     }

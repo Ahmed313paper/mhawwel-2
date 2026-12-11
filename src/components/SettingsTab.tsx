@@ -115,12 +115,8 @@ export const SettingsTab: React.FC<SettingsTabProps> = ({
   };
 
   const handleForceUpdateClick = async () => {
-    const res = await onForceUpdate();
-    if (res === 'updated') {
-      window.location.reload();
-    } else {
-      onNotify(t.settings.upToDateToast, 'success');
-    }
+    await onForceUpdate();
+    window.location.href = window.location.pathname + '?v=' + Date.now();
   };
 
   const pdfSizeOptions: PickerOption<PdfPageSize>[] = [
@@ -519,6 +515,7 @@ export const SettingsTab: React.FC<SettingsTabProps> = ({
 
                   <button
                     type="button"
+                    data-testid="settings-force-update-btn"
                     disabled={isCheckingUpdate}
                     onClick={handleForceUpdateClick}
                     className="min-h-[44px] w-full px-4 py-2.5 rounded-xl border text-xs font-semibold flex items-center justify-center gap-2 disabled:opacity-60"

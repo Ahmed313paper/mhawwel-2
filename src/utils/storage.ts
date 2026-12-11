@@ -199,7 +199,7 @@ export async function clearConversionHistory(): Promise<void> {
 export function exportSettingsJson(settings: AppSettings): string {
   const payload = {
     app: 'muhawwil',
-    version: '1.0.0',
+    version: 'V2.0',
     exportedAt: new Date().toISOString(),
     settings: sanitizeSettings(settings),
   };
