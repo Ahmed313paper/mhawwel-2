@@ -14,7 +14,7 @@ interface MuhawwilIconProps {
  * 1. layer-source-doc (Upper-Right): Bold white outlined document frame tilted 45° + solid folded dog-ear flap
  * 2. layer-shift-arrows (Center Seam): Opposing hooked shift arrows separated by a crisp #5B6472 diagonal gap
  * 3. layer-converted-card (Lower-Left): Solid white card with stepped dividing gap, diagonal stripes, & 3 notches
- * 4. layer-pixels (Bottom-Left): 5 detached pure white square MIVRA pixels cascading toward bottom-left
+ * 4. layer-pixels (Bottom-Left): 5 detached pure white square MIRVA pixels cascading toward bottom-left
  */
 export const MuhawwilIcon: React.FC<MuhawwilIconProps> = ({
   size = 48,
@@ -141,7 +141,7 @@ export const MuhawwilIcon: React.FC<MuhawwilIconProps> = ({
         />
       </g>
 
-      {/* Layer 4: 5 Detached White MIVRA Square Pixels (largest to smallest) */}
+      {/* Layer 4: 5 Detached White MIRVA Square Pixels (largest to smallest) */}
       <g className="layer-pixels">
         <rect
           x="84"
@@ -203,8 +203,8 @@ interface MuhawwilWordmarkProps {
  * Connected geometric wordmark built with real Alexandria ExtraBold (800) typography
  * (letter-spacing: 0, ligatures/calt enabled) so Arabic letters never detach:
  * - Arabic: Crisp connected "مُحوّل" with subtle circular conversion-arrow badge above و
- *   and 3 tiny white square MIVRA pixels dissolving off bottom-left tail of ل
- * - English: Crisp connected "MUHAWWIL" with 3 tiny white square MIVRA pixels off bottom-right of L
+ *   and 3 tiny white square MIRVA pixels dissolving off bottom-left tail of ل
+ * - English: Crisp connected "MUHAWWIL" with 3 tiny white square MIRVA pixels off bottom-right of L
  */
 export const MuhawwilWordmark: React.FC<MuhawwilWordmarkProps> = ({
   language,
@@ -230,7 +230,7 @@ export const MuhawwilWordmark: React.FC<MuhawwilWordmarkProps> = ({
         aria-label="MUHAWWIL"
       >
         <span>MUHAWWIL</span>
-        {/* 3 tiny white square MIVRA pixels (3px-5px) dissolving off bottom-right foot of L */}
+        {/* 3 tiny white square MIRVA pixels (3px-5px) dissolving off bottom-right foot of L */}
         <span
           aria-hidden="true"
           className="pointer-events-none absolute"
@@ -325,7 +325,7 @@ export const MuhawwilWordmark: React.FC<MuhawwilWordmarkProps> = ({
           <polygon points="5.2,13.8 9.5,14.8 5.8,18" fill={accentColor} />
         </svg>
 
-        {/* 3 tiny white square MIVRA pixels (3px-5px) dissolving off bottom-left tail of ل */}
+        {/* 3 tiny white square MIRVA pixels (3px-5px) dissolving off bottom-left tail of ل */}
         <span
           aria-hidden="true"
           className="pointer-events-none absolute"
@@ -375,12 +375,12 @@ export const MuhawwilWordmark: React.FC<MuhawwilWordmarkProps> = ({
 };
 
 /**
- * Compact MIVRA Silver Leaf Logo (28px default, matching 73533.jpg):
+ * Compact MIRVA Silver Leaf Logo (28px default, matching 73533.jpg):
  * - Diagonal split leaf rising bottom-left to top-right
  * - Upper-left half + stem in pure #FFFFFF
  * - Lower-right half in Titanium Silver #5B6472 with notched edge + 3 detached #5B6472 micro-pixels
  */
-export const MivraSilverLogo: React.FC<{ size?: number; className?: string }> = ({
+export const MirvaSilverLogo: React.FC<{ size?: number; className?: string }> = ({
   size = 28,
   className = '',
 }) => {
@@ -416,16 +416,16 @@ export const MivraSilverLogo: React.FC<{ size?: number; className?: string }> = 
 };
 
 /**
- * Compact MIVRA wordmark + Arabic subtitle matching 73533.jpg:
- * - "MIVRA" in 13px Alexandria 700, #FFFFFF, letter-spacing 0.18em, inner triangle of A in #5B6472
+ * Compact MIRVA wordmark + Arabic subtitle matching 73533.jpg:
+ * - "MIRVA" in 13px Alexandria 700, #FFFFFF, letter-spacing 0.18em, inner triangle of A in #5B6472
  * - "ميرفا" centered underneath in 11px #94A3B8
  */
-export const MivraSilverFooterLogo: React.FC<{ className?: string }> = ({
+export const MirvaSilverFooterLogo: React.FC<{ className?: string }> = ({
   className = '',
 }) => {
   return (
     <div className={`flex flex-col items-center justify-center text-center ${className}`}>
-      <MivraSilverLogo size={28} />
+      <MirvaSilverLogo size={28} />
       <div
         dir="ltr"
         className="mt-1.5 inline-flex items-baseline justify-center select-none"
@@ -438,9 +438,9 @@ export const MivraSilverFooterLogo: React.FC<{ className?: string }> = ({
           color: '#FFFFFF',
           paddingInlineStart: '0.18em',
         }}
-        aria-label="MIVRA"
+        aria-label="MIRVA"
       >
-        <span>MIVR</span>
+        <span>MIRV</span>
         <span className="relative inline-block" style={{ letterSpacing: 0 }}>
           A
           <svg

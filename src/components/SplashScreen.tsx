@@ -44,7 +44,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
             className="text-white"
           />
           <span className="text-xs font-medium tracking-wider text-white/90">
-            {subtitle} · MIVRA
+            {subtitle} · MIRVA
           </span>
         </div>
       </div>

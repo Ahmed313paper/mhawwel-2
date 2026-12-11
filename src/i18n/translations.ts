@@ -342,7 +342,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
       changeFileBtn: 'تغيير الملف',
     },
     splash: {
-      subtitle: 'منظومة MIVRA',
+      subtitle: 'منظومة MIRVA',
     },
     smartHub: {
       title: 'الكشف الذكي الفوري',
@@ -557,10 +557,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
       pauseLabel: 'إيقاف',
     },
     settings: {
-      heroVersion: 'الإصدار V2.0 • منظومة MIVRA',
+      heroVersion: 'الإصدار V2.0 • منظومة MIRVA',
       heroEcosystem: 'معالجة محلية 100% داخل الجهاز',
       footerVersionTitle: 'V2.0 مُحوّل',
-      footerPrivacyNote: 'من تطوير MIVRA (ميرفا) — استوديو تحويل وضغط ملفات محلي بالكامل بدون سحابة أو تتبع.',
+      footerPrivacyNote: 'من تطوير MIRVA (ميرفا) — استوديو تحويل وضغط ملفات محلي بالكامل بدون سحابة أو تتبع.',
       accDefaultsTitle: 'إعدادات التحويل الافتراضية',
       accDefaultsSub: 'الجودة، مقاس PDF، والتسمية التسلسلية',
       defaultQuality: 'جودة الصور الافتراضية',
@@ -660,7 +660,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
       changeFileBtn: 'Change File',
     },
     splash: {
-      subtitle: 'MIVRA Ecosystem',
+      subtitle: 'MIRVA Ecosystem',
     },
     smartHub: {
       title: 'Instant Smart Detect',
@@ -875,10 +875,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
       pauseLabel: 'Pause',
     },
     settings: {
-      heroVersion: 'Version V2.0 • MIVRA Ecosystem',
+      heroVersion: 'Version V2.0 • MIRVA Ecosystem',
       heroEcosystem: '100% Local-First Device Processing',
       footerVersionTitle: 'Muhawwil V2.0',
-      footerPrivacyNote: 'Developed by MIVRA — 100% local file conversion & compression studio with zero cloud or tracking.',
+      footerPrivacyNote: 'Developed by MIRVA — 100% local file conversion & compression studio with zero cloud or tracking.',
       accDefaultsTitle: 'Default Conversion Settings',
       accDefaultsSub: 'Quality, PDF page size, and sequential rename',
       defaultQuality: 'Default Image Quality',

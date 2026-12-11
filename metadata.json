@@ -1,6 +1,6 @@
 {
   "name": "Remix مُحوّل — Muhawwil",
-  "description": "محوّل ملفات محلي بالكامل من منظومة MIVRA لتحويل وضغط الصور والمستندات والوسائط مباشرة على جهازك بدون خوادم.",
+  "description": "محوّل ملفات محلي بالكامل من منظومة MIRVA لتحويل وضغط الصور والمستندات والوسائط مباشرة على جهازك بدون خوادم.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

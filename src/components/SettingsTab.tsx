@@ -23,7 +23,7 @@ import {
   parseImportedSettingsJson,
 } from '../utils/storage';
 import {
-  MivraSilverFooterLogo,
+  MirvaSilverFooterLogo,
   MuhawwilIcon,
   MuhawwilWordmark,
 } from './BrandGraphics';
@@ -541,7 +541,7 @@ export const SettingsTab: React.FC<SettingsTabProps> = ({
         })}
       </div>
 
-      {/* Compact & Refined MIVRA Footer Card (73543.jpg & 73533.jpg style) */}
+      {/* Compact & Refined MIRVA Footer Card (73543.jpg & 73533.jpg style) */}
       <footer
         data-testid="settings-footer-card"
         className="w-full rounded-2xl border p-4 sm:p-5 flex flex-col mt-1"
@@ -575,7 +575,7 @@ export const SettingsTab: React.FC<SettingsTabProps> = ({
             borderColor: 'rgba(148, 163, 184, 0.14)',
           }}
         >
-          <MivraSilverFooterLogo />
+          <MirvaSilverFooterLogo />
         </div>
       </footer>
 

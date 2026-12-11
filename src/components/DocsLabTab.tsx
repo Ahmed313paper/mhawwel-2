@@ -132,7 +132,7 @@ export const DocsLabTab: React.FC<DocsLabTabProps> = ({
   const [subFilename, setSubFilename] = useState<string>('subtitles');
 
   // 3B: Offline QR Studio
-  const [qrInput, setQrInput] = useState<string>('https://mivra.app');
+  const [qrInput, setQrInput] = useState<string>('https://mirva.app');
   const [qrAssets, setQrAssets] = useState<{ pngDataUrl: string; svgString: string } | null>(null);
 
   useEffect(() => {
