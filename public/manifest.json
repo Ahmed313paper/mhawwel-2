@@ -1,0 +1,38 @@
+{
+  "id": "/",
+  "name": "مُحوّل - Muhawwil",
+  "short_name": "مُحوّل",
+  "description": "محوّل ملفات محلي بالكامل من منظومة MIVRA لتحويل وضغط الصور والمستندات والوسائط مباشرة على جهازك.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#5B6472",
+  "background_color": "#0F1318",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
